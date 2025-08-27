@@ -1,0 +1,70 @@
+.promotion {
+    margin-top: 40px;
+    font-family: "Montserrat", sans-serif;
+    padding-bottom: 40px;
+}
+
+.promotion h2 {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #5B5B5B;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+.promotion .carousel {
+    position: relative;
+    overflow: visible;
+}
+
+
+.promotion .carousel-inner {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.promo-img {
+    display: block;
+    margin: 0 auto;
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+}
+
+/* Стрелки */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+/* Индикаторы (точки) */
+.promotion .carousel-indicators {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -30px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 3;
+}
+
+.promotion .carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #888;
+    border: none;
+    padding: 0;
+}
+
+.promotion .carousel-indicators .active {
+    background-color: #ff6600;
+}
